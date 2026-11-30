@@ -1,17 +1,320 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ВитаЧек</title>
-  <style>
-    body { font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; }
-    h1 { color: #2b6cb0; }
-  </style>
+  <title>ВитаЧек - электрохимические сенсоры для витаминов группы B</title>
+  <meta name="description" content="«ВитаЧек» - электрохимические сенсоры на основе химически модифицированных электродов для экспресс-определения водорастворимых витаминов группы B методом циклической вольтамперометрии.">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ВитаЧек - электрохимические сенсоры для витаминов группы B">
+  <meta property="og:description" content="Экспресс-определение водорастворимых витаминов группы B методом ЦВА на химически модифицированных электродах.">
+  <!-- NOTE: messengers need absolute URLs here. After deploy set og:image to https://<login>.github.io/<repo>/img/hero-lab.jpg and add og:url with the site address. -->
+  <meta property="og:image" content="img/hero-lab.jpg">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>ВитаЧек</h1>
-  <p>Скоро здесь будет что-то интересное.</p>
-  <img src="./logo.jpeg">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="ВитаЧек - в начало страницы">
+        <img class="brand__logo" src="img/logo.png" alt="" width="40" height="40">
+        <span class="brand__name">ВитаЧек</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Разделы страницы">
+        <ul class="nav-list">
+          <li><a href="#overview">Обзор</a></li>
+          <li><a href="#cva">ЦВА</a></li>
+          <li><a href="#analytes">Аналиты</a></li>
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#kit">Комплектация</a></li>
+          <li><a href="#documents">Документы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary aria-label="Меню"><span class="nav-mobile__icon" aria-hidden="true"></span></summary>
+        <!-- NOTE: the only script on the page - closes the mobile menu after a link is chosen; without JS the menu still works, it just stays open. -->
+        <nav aria-label="Разделы страницы" onclick="if (event.target.closest('a')) this.closest('details').open = false">
+          <ul class="nav-list">
+            <li><a href="#overview">Обзор</a></li>
+            <li><a href="#cva">ЦВА</a></li>
+            <li><a href="#analytes">Аналиты</a></li>
+            <li><a href="#advantages">Преимущества</a></li>
+            <li><a href="#kit">Комплектация</a></li>
+            <li><a href="#documents">Документы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero section--dark" id="top">
+      <div class="container hero__inner">
+        <span class="chip">Инновационная разработка</span>
+        <h1 class="hero__title">Высокочувствительные электрохимические сенсоры <span class="accent">для витаминов группы B</span></h1>
+        <p class="hero__lead">«ВитаЧек» специализируется на разработке электрохимических сенсоров на основе химически модифицированных электродов. Наша технология позволяет проводить точное определение содержания водорастворимых витаминов группы B методом циклической вольтамперометрии (ЦВА).</p>
+        <a class="btn btn--accent" href="#contacts">Оставить заявку</a>
+      </div>
+      <svg class="hero__curve" viewBox="0 0 300 140" fill="none" aria-hidden="true" focusable="false">
+        <path d="M10 110 C 70 108, 110 100, 140 40 C 160 5, 175 70, 200 60 C 240 45, 270 30, 290 20" stroke="currentColor" class="hero__curve-main" stroke-width="5" stroke-linecap="round"/>
+        <path d="M10 120 C 80 125, 120 135, 150 100 C 170 75, 190 130, 220 110 C 250 92, 275 80, 290 70" stroke="currentColor" class="hero__curve-second" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </section>
+
+    <section class="section section--overview" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="overview-title">Обзор</h2>
+        <div class="grid grid--3 overview-cards">
+          <article class="card card--raised">
+            <h3 class="card__title">Аппаратная часть</h3>
+            <p>Твердотельные наконечники с химически модифицированной рабочей поверхностью, разработанные в формате универсальных сменных насадок, которые легко устанавливаются в любую стандартную трёхэлектродную ячейку.</p>
+          </article>
+          <article class="card card--raised">
+            <h3 class="card__title">Методическая часть</h3>
+            <p>Отлаженная методика циклической вольтамперометрии (ЦВА), которая пошагово объясняет все этапы и расчёты, включая пробоподготовку, приготовление растворов и другие операции.</p>
+          </article>
+          <article class="card card--raised">
+            <h3 class="card__title">Принцип работы</h3>
+            <p>В основе лежит регистрация электрохимического отклика на модифицированном электроде. Пики на вольтамперограмме соответствуют окислению или восстановлению витаминов, что позволяет их точно идентифицировать.</p>
+          </article>
+        </div>
+
+        <div class="split overview-body">
+          <div>
+            <p class="eyebrow">Обзор</p>
+            <h3 class="section__title">Аналитический инструмент для экспресс-анализа</h3>
+            <p class="section__lead">«ВитаЧек» - это современный аналитический инструмент для экспресс-определения водорастворимых витаминов группы B, основанный на передовых достижениях электрохимии.</p>
+            <dl class="stats">
+              <div class="stat">
+                <dt class="stat__label">Рабочий линейный диапазон</dt>
+                <dd class="stat__value">10<sup>−3</sup>-10<sup>−5</sup> моль/л</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat__label">Экспертная поддержка для клиентов по контракту</dt>
+                <dd class="stat__value">24/7</dd>
+              </div>
+            </dl>
+          </div>
+          <img class="photo" src="img/overview-lab.jpg" alt="Лаборатория: сенсоры-наконечники ВитаЧек на столе, на мониторе вольтамперограмма" width="1024" height="572" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="cva" aria-labelledby="cva-title">
+      <div class="container">
+        <p class="eyebrow">Метод</p>
+        <h2 class="section__title" id="cva-title">Циклическая вольтамперометрия (ЦВА)</h2>
+        <p class="section__lead">Сравнение электрохимического отклика немодифицированного электрода и сенсора «ВитаЧек». Химическая модификация поверхности обеспечивает многократное усиление целевого сигнала.</p>
+        <div class="grid grid--2">
+          <figure class="card figure-card">
+            <img src="img/cva-before.png" alt="Вольтамперограмма немодифицированного электрода: пиков нет" width="800" height="654" loading="lazy">
+            <figcaption>
+              <h3 class="card__title">До модификации</h3>
+              <ul class="list list--muted">
+                <li>Отсутствие электрохимического отклика</li>
+                <li>Невозможность определения аналита</li>
+              </ul>
+            </figcaption>
+          </figure>
+          <figure class="card figure-card figure-card--highlight">
+            <img src="img/cva-after.png" alt="Вольтамперограмма сенсора ВитаЧек: выраженные пики окисления и восстановления" width="800" height="617" loading="lazy">
+            <figcaption>
+              <h3 class="card__title">После модификации <span class="badge">ВитаЧек</span></h3>
+              <ul class="list list--check">
+                <li>Чётко выраженные пики окисления/восстановления</li>
+                <li>Значительное увеличение силы тока</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="analytes" aria-labelledby="analytes-title">
+      <div class="container">
+        <p class="eyebrow">Аналиты</p>
+        <h2 class="section__title" id="analytes-title">Определяемые вещества</h2>
+        <p class="section__lead">На данный момент была успешно проведена апробация методики на витаминах B6 и B2. Для других витаминов группы B мы подбираем материал электрода и модификатор индивидуально под Ваш заказ.</p>
+        <h3 class="subhead">Успешно апробированы</h3>
+        <div class="grid grid--2">
+          <figure class="card figure-card">
+            <figcaption class="analyte__head">
+              <div>
+                <h3 class="card__title">Витамин B6</h3>
+                <p class="analyte__name">Пиридоксин</p>
+              </div>
+              <span class="badge">Готово к внедрению</span>
+            </figcaption>
+            <img src="img/analyte-b6.png" alt="Вольтамперограммы пиридоксина: 1 - без модификации, 2 - сенсор ВитаЧек" width="800" height="661" loading="lazy">
+            <p class="figure-note">1 - без модификации, 2 - сенсор «ВитаЧек»</p>
+          </figure>
+          <figure class="card figure-card">
+            <figcaption class="analyte__head">
+              <div>
+                <h3 class="card__title">Витамин B2</h3>
+                <p class="analyte__name">Рибофлавин</p>
+              </div>
+              <span class="badge">Готово к внедрению</span>
+            </figcaption>
+            <img src="img/analyte-b2.png" alt="Вольтамперограммы рибофлавина: 1 - без модификации, 2 - сенсор ВитаЧек" width="800" height="676" loading="lazy">
+            <p class="figure-note">1 - без модификации, 2 - сенсор «ВитаЧек»</p>
+          </figure>
+        </div>
+
+        <div class="panel">
+          <div class="panel__text">
+            <h3 class="panel__title">Другие аналиты - по индивидуальному заказу</h3>
+            <p>Мы постоянно расширяем перечень аналитов. Если Вам необходимо определять другие водорастворимые витамины группы B, мы подберём оптимальный состав модифицирующего покрытия под вашу задачу.</p>
+            <ul class="chips">
+              <li class="chip chip--light"><b>B1</b> Тиамин</li>
+              <li class="chip chip--light"><b>B3</b> Никотиновая кислота</li>
+              <li class="chip chip--light"><b>B9</b> Фолиевая кислота</li>
+              <li class="chip chip--light"><b>B12</b> Цианокобаламин</li>
+            </ul>
+          </div>
+          <a class="btn btn--primary" href="mailto:sokolovatatana540@gmail.com?subject=%D0%9F%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%20%D1%81%D0%B5%D0%BD%D1%81%D0%BE%D1%80%D0%B0%20%D0%BF%D0%BE%D0%B4%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82&amp;body=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%3A%0A%D0%9C%D0%B0%D1%82%D1%80%D0%B8%D1%86%D0%B0%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D0%B0%3A%0A%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%3A%0A">Обсудить задачу с разработчиком</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="purpose" aria-labelledby="purpose-title">
+      <div class="container split">
+        <img class="photo" src="img/purpose-pills.jpg" alt="Блистеры с таблетками - фармацевтические субстанции" width="1024" height="615" loading="lazy">
+        <div>
+          <p class="eyebrow">Назначение и применение</p>
+          <h2 class="section__title" id="purpose-title">Для фармацевтики и лабораторий</h2>
+          <div class="purpose-item">
+            <h3 class="card__title">Назначение</h3>
+            <p>Количественное определение водорастворимых витаминов группы B в жидких средах и фармацевтических субстанциях.</p>
+          </div>
+          <div class="purpose-item">
+            <h3 class="card__title">Применение</h3>
+            <p>Сенсор применяется в фармацевтической промышленности для контроля качества на производстве, в контрольно-аналитических лабораториях, а также в НИИ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <p class="eyebrow">Преимущества</p>
+        <h2 class="section__title" id="advantages-title">Почему выбирают «ВитаЧек»</h2>
+        <div class="grid grid--3 advantages">
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            <h3 class="card__title">Безопасность</h3>
+            <p>Контроль качества на каждом этапе производства и соответствие строгим нормативным требованиям.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg>
+            <h3 class="card__title">Модульность</h3>
+            <p>Сменные твердотельные наконечники, легко интегрируемые в стандартные измерительные установки.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+            <h3 class="card__title">Селективность</h3>
+            <p>Высокая избирательность сенсоров к целевым аналитам в присутствии сопутствующих компонентов.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg>
+            <h3 class="card__title">Стабильность</h3>
+            <p>Прочное закрепление модифицирующего слоя и устойчивость электродов к деградации в процессе многократных циклов.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+            <h3 class="card__title">Эффективность</h3>
+            <p>Научно обоснованная методика, значительно снижающая затраты времени и ресурсов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="kit" aria-labelledby="kit-title">
+      <div class="container">
+        <p class="eyebrow">Комплектация</p>
+        <h2 class="section__title" id="kit-title">Что входит в комплект</h2>
+        <div class="grid grid--2 kit-photos">
+          <img class="photo" src="img/kit-tips.jpg" alt="Сменные электроды-наконечники ВитаЧек" width="1024" height="572" loading="lazy">
+          <img class="photo" src="img/kit-manual.jpg" alt="Методичка «Методика электрохимического определения» на лабораторном столе" width="1024" height="572" loading="lazy">
+        </div>
+        <ol class="grid grid--3 kit-list">
+          <li class="card">
+            <span class="kit-list__num" aria-hidden="true">01</span>
+            <h3 class="card__title">Сменные наконечники</h3>
+            <p>Набор модифицированных электродов-наконечников для проведения измерений.</p>
+          </li>
+          <li class="card">
+            <span class="kit-list__num" aria-hidden="true">02</span>
+            <h3 class="card__title">Методическая документация</h3>
+            <p>Пошаговый рабочий протокол выполнения анализа.</p>
+          </li>
+          <li class="card">
+            <span class="kit-list__num" aria-hidden="true">03</span>
+            <h3 class="card__title">Индивидуальный подбор</h3>
+            <p>Материал электрода и модификатор подбираются индивидуально под задачи вашей лаборатории.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="documents" aria-labelledby="documents-title">
+      <div class="container">
+        <p class="eyebrow">Документы</p>
+        <h2 class="section__title" id="documents-title">Документы по запросу</h2>
+        <p class="section__lead">Методическая документация предоставляется по запросу. Напишите нам, и мы пришлём нужный документ.</p>
+        <div class="grid grid--2">
+          <article class="card doc-card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+            <h3 class="card__title">Методика электрохимического определения</h3>
+            <a class="btn btn--outline" href="mailto:sokolovatatana540@gmail.com?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%3A%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BA%D0%B0%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%85%D0%B8%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F&amp;body=%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%3A%0A%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%3A%0A">Запросить</a>
+          </article>
+          <article class="card doc-card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+            <h3 class="card__title">Пошаговый рабочий протокол измерений методом ЦВА</h3>
+            <a class="btn btn--outline" href="mailto:sokolovatatana540@gmail.com?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%3A%20%D0%9F%D0%BE%D1%88%D0%B0%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%20%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC%20%D0%A6%D0%92%D0%90&amp;body=%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%3A%0A%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%3A%0A">Запросить</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow eyebrow--light">Контакты</p>
+          <h2 class="section__title" id="contacts-title">Оставить заявку</h2>
+          <p class="section__lead">Свяжитесь с нами для оформления заказа или получения консультации по подбору сенсора для Вашей лаборатории.</p>
+          <a class="btn btn--accent" href="mailto:sokolovatatana540@gmail.com?subject=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%B5%D0%BD%D1%81%D0%BE%D1%80%20%D0%92%D0%B8%D1%82%D0%B0%D0%A7%D0%B5%D0%BA&amp;body=%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%3A%0A%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D1%8E%D1%89%D0%B8%D0%B5%20%D0%B2%D0%B8%D1%82%D0%B0%D0%BC%D0%B8%D0%BD%D1%8B%3A%0A%D0%9F%D1%80%D0%B5%D0%B4%D0%BF%D0%BE%D0%BB%D0%B0%D0%B3%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%BE%D0%B1%D1%8A%D1%91%D0%BC%D1%8B%3A%0A%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%3A%0A">Написать на почту</a>
+        </div>
+        <div class="contacts__card">
+          <p class="contacts__label">Почта</p>
+          <p class="contacts__email">sokolovatatana540<wbr>@gmail.com</p>
+          <p class="contacts__label">Приём заявок</p>
+          <p>Пн-Пт: 9:00-18:00</p>
+          <p class="contacts__note">Для оптовых заказов и НИР: напишите нам на почту, указав интересующие витамины и предполагаемые объёмы исследований. Мы подготовим индивидуальное коммерческое предложение.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__partners">
+        <img src="img/logo-fond.png" alt="Фонд содействия инновациям" width="167" height="95" loading="lazy">
+        <img src="img/logo-putp.png" alt="Платформа университетского технологического предпринимательства" width="120" height="96" loading="lazy">
+        <p>Проект реализован при поддержке Фонда содействия инновациям в рамках программы «Студенческий стартап» мероприятия «Платформа университетского технологического предпринимательства» федерального проекта «Технологии».</p>
+      </div>
+      <div class="site-footer__bottom">
+        <a class="brand" href="#top">
+          <img class="brand__logo" src="img/logo.png" alt="" width="32" height="32" loading="lazy">
+          <span class="brand__name">ВитаЧек <span class="brand__tagline">электрохимические сенсоры</span></span>
+        </a>
+        <p>© 2026 ВитаЧек. Все права защищены</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
